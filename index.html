@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width,initial-scale=1"/>
-<title>Harshil Sharma — Data Scientist</title>
-<meta name="description" content="Harshil Sharma — Data Scientist and UBC Master of Data Science student building agentic & generative AI. Multi-agent systems, RAG pipelines, vision-language models."/>
+<title>Harshil Sharma — AI Engineer &amp; Data Scientist</title>
+<meta name="description" content="Harshil Sharma — AI Engineer &amp; Data Scientist, and Master of Data Science student at UBC. Agentic AI, RAG and LLM systems across healthcare, e-commerce and mining."/>
 <meta name="color-scheme" content="light dark"/>
 <script>
 /* pick the theme before first paint: saved choice, else the system setting */
@@ -653,6 +653,23 @@ footer .garden{margin-bottom:-4px}
 .blog-grid>.go:nth-child(4){animation-delay:.3s}
 @media(max-width:1280px){nav.main a{padding:16px 12px;letter-spacing:.12em}nav.main a svg{display:none}}
 
+/* ═════════ FEATURED PROJECTS ═════════ */
+.feat-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:30px;margin-top:26px}
+@media(min-width:820px){.feat-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.res-card.feat{position:relative;padding:0;gap:0}
+.feat-shot{display:block;overflow:hidden;aspect-ratio:3/2;background:#14120f;border-bottom:2px solid var(--ca-ink)}
+.feat-shot img{display:block;width:100%;height:100%;object-fit:cover;transition:scale .5s cubic-bezier(.2,.9,.3,1)}
+.feat:hover .feat-shot img{scale:1.03}
+.feat-body{flex:1;display:flex;flex-direction:column;gap:12px;padding:20px 22px 22px}
+.res-card.feat h3{font-size:clamp(25px,2.6vw,32px);line-height:1.1;letter-spacing:-.022em}
+.res-card.feat p{font-size:15px;line-height:1.6}
+.feat-grid>.go:nth-child(2){animation-delay:.12s}
+.res-links{display:flex;flex-wrap:wrap;gap:12px 28px;margin-top:6px}
+.res-links .plink{margin-top:0}
+@media(prefers-reduced-motion:reduce){.feat-shot img{transition:none}}
+/* keep the intro clear of the tilted photos on laptop screens */
+@media(min-width:1100px) and (max-width:1365px){.bio{max-width:calc(100vw - 620px)}}
+
 /* ═════════ THEME (light / dark) ═════════ */
 .hd-cta{border-color:var(--page-ink)}
 .cta{border-color:var(--btn-bg);background:var(--btn-bg);color:var(--btn-fg)}
@@ -855,10 +872,6 @@ footer .garden{margin-bottom:-4px}
           <svg viewBox="0 0 24 24" fill="currentColor" stroke="#fff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" aria-hidden="true"><path d="M12 3a3.6 3.6 0 100 7.2A3.6 3.6 0 0012 3zM4.8 20a7.2 7.2 0 0114.4 0z"/></svg>
           About
         </a>
-        <a href="#education">
-          <svg viewBox="0 0 24 24" fill="currentColor" stroke="#fff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" aria-hidden="true"><path d="M12 3 1 9l11 6 9-4.9V17h2V9z M5 13.2v4L12 21l7-3.8v-4L12 17z"/></svg>
-          Education
-        </a>
         <a href="#experience">
           <svg viewBox="0 0 24 24" fill="currentColor" stroke="#fff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" aria-hidden="true"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z"/></svg>
           Experience
@@ -866,6 +879,10 @@ footer .garden{margin-bottom:-4px}
         <a href="#projects">
           <svg viewBox="0 0 24 24" fill="currentColor" stroke="#fff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" aria-hidden="true"><path d="M12 2c1 5 4 8 9 9-5 1-8 4-9 9-1-5-4-8-9-9 5-1 8-4 9-9Z"/></svg>
           Projects
+        </a>
+        <a href="#education">
+          <svg viewBox="0 0 24 24" fill="currentColor" stroke="#fff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" aria-hidden="true"><path d="M12 3 1 9l11 6 9-4.9V17h2V9z M5 13.2v4L12 21l7-3.8v-4L12 17z"/></svg>
+          Education
         </a>
         <a href="#blog">
           <svg viewBox="0 0 24 24" fill="currentColor" stroke="#fff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" aria-hidden="true"><path d="M4 20l1.2-4.6L16.8 3.8a2 2 0 0 1 2.9 0l.5.5a2 2 0 0 1 0 2.9L8.6 18.8z"/></svg>
@@ -901,8 +918,8 @@ footer .garden{margin-bottom:-4px}
     </div>
   </div>
   <div class="mnav" id="mnav">
-    <a href="#about">About</a><a href="#education">Education</a><a href="#experience">Experience</a>
-    <a href="#projects">Projects</a><a href="#research">Research</a><a href="#blog">Blog</a><a href="#contact">Contact</a>
+    <a href="#about">About</a><a href="#experience">Experience</a><a href="#projects">Projects</a>
+    <a href="#research">Research</a><a href="#education">Education</a><a href="#blog">Blog</a><a href="#contact">Contact</a>
     <a href="resume.html">Résumé</a>
   </div>
 </header>
@@ -950,7 +967,7 @@ footer .garden{margin-bottom:-4px}
         </div>
         <div style="left:0;bottom:0;transform:translate(-50%,50%)">
           <span class="rv drop" style="--rot:-7deg;display:inline-block">
-            <span class="tag-hand" style="background:var(--ca-yellow)">Data Scientist
+            <span class="tag-hand" style="background:var(--ca-yellow)">AI Engineer
               <svg class="arrow" style="right:-28px;top:-16px;transform:scaleX(-1)" viewBox="0 0 40 40" fill="none" stroke="var(--ca-ink)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M34 33C25 24 15 21 9 9"/><path d="M8 21 7 7l14 4"/></svg>
             </span>
           </span>
@@ -959,7 +976,7 @@ footer .garden{margin-bottom:-4px}
           <span class="rv drop" style="--rot:4deg;display:inline-block">
             <span class="tag-hand" style="background:var(--ca-mint)">
               <svg class="arrow" style="left:-24px;top:-24px" viewBox="0 0 40 40" fill="none" stroke="var(--ca-ink)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M34 33C25 24 15 21 9 9"/><path d="M8 21 7 7l14 4"/></svg>
-              UBC student 🌸
+              Data Scientist 🌸
             </span>
           </span>
         </div>
@@ -967,8 +984,8 @@ footer .garden{margin-bottom:-4px}
     </div>
 
     <div class="hero-mob">
-      <span class="tag-hand rv drop" style="--rot:-5deg;background:var(--ca-yellow)">Data Scientist</span>
-      <span class="tag-hand rv drop" style="--rot:4deg;background:var(--ca-mint)">UBC student 🌸</span>
+      <span class="tag-hand rv drop" style="--rot:-5deg;background:var(--ca-yellow)">AI Engineer</span>
+      <span class="tag-hand rv drop" style="--rot:4deg;background:var(--ca-mint)">Data Scientist 🌸</span>
     </div>
 
     <p class="status rv pop"><i style="background:var(--ca-magenta)"></i>Now: Master of Data Science @ UBC</p>
@@ -1038,7 +1055,7 @@ footer .garden{margin-bottom:-4px}
 
   <div class="about-in wrap">
     <div class="rv scaleIn" style="margin-top:30px"><span class="badge-box">what's up</span></div>
-    <p class="bio rv pop" data-split-words>I'm a data scientist doing my Master of Data Science at UBC, after two years building agentic AI for real clients. Off the clock I bake, paint and dance. ✿ Multi-agent systems, RAG and vision models that make it past the demo. 🦋</p>
+    <p class="bio rv pop" data-split-words>I'm an AI engineer and data scientist with 2+ years building agentic AI, RAG and LLM systems: healthcare, e-commerce and mining at Fractal, biometric security and disaster management at C-DOT. Now I'm doing my Master of Data Science at UBC. ✿ Off the clock I bake, paint and dance. 🦋</p>
 
     <div class="pola-mob">
       <figure class="polaroid" style="transform:rotate(-3deg)">
@@ -1055,12 +1072,12 @@ footer .garden{margin-bottom:-4px}
 
     <div class="chips">
       <div class="chip-pair rv scaleIn">
-        <span class="chip-txt torn1" style="background:var(--ca-yellow)">Generative AI</span>
-        <span class="chip-emo torn2" style="background:var(--ca-yellow)" aria-hidden="true"><span class="emo-a">✨</span><span class="emo-b">🌼</span></span>
+        <span class="chip-txt torn1" style="background:var(--ca-yellow)">Agentic AI</span>
+        <span class="chip-emo torn2" style="background:var(--ca-yellow)" aria-hidden="true"><span class="emo-a">🤖</span><span class="emo-b">🌼</span></span>
       </div>
       <div class="chip-pair rv scaleIn">
-        <span class="chip-txt torn2" style="background:var(--ca-green);color:#fff">Multi-Agent Systems</span>
-        <span class="chip-emo torn1" style="background:var(--ca-green)" aria-hidden="true"><span class="emo-a">🤖</span><span class="emo-b">🦋</span></span>
+        <span class="chip-txt torn2" style="background:var(--ca-green);color:#fff">RAG &amp; LLMs</span>
+        <span class="chip-emo torn1" style="background:var(--ca-green)" aria-hidden="true"><span class="emo-a">✨</span><span class="emo-b">🦋</span></span>
       </div>
       <div class="chip-pair rv scaleIn">
         <span class="chip-txt torn1" style="background:var(--ca-magenta);color:#fff">Computer Vision</span>
@@ -1070,6 +1087,307 @@ footer .garden{margin-bottom:-4px}
         <span class="chip-txt torn2" style="background:var(--ca-blue)">Data Analytics</span>
         <span class="chip-emo torn1" style="background:var(--ca-blue)" aria-hidden="true"><span class="emo-a">📊</span><span class="emo-b">🌷</span></span>
       </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═════════ EXPERIENCE ═════════ -->
+<section class="ca-grid" id="experience" style="padding-top:clamp(40px,6vw,72px);padding-bottom:clamp(56px,8vw,110px)">
+  <span class="deco desk turn" style="--s:84px;left:5%;top:60px" aria-hidden="true"><svg><use href="#blossom" style="--p:var(--ca-yellow-soft);--c:var(--ca-magenta)"/></svg></span>
+  <span class="deco desk" style="--s:62px;right:8%;top:110px;--r:20deg" aria-hidden="true"><svg><use href="#tulip" style="--p:var(--ca-orange)"/></svg></span>
+  <div class="work-hd" style="position:relative">
+    <p class="ca-hand lbl-hand rv pop">where I've worked!</p>
+    <div class="rv" style="margin-top:14px">
+      <span class="ca-display" style="font-size:clamp(38px,6.4vw,80px);display:inline-block" data-split>EXPERIENCE</span>
+    </div>
+    <div class="rv drop" style="--rot:-5deg;margin-top:28px;display:inline-block">
+      <span class="tape" style="background:var(--ca-pink-soft)">From knowledge graphs to multi-agent GenAI, one season at a time. 🌱</span>
+    </div>
+  </div>
+
+  <div class="stack">
+    <!-- 01 · Fractal -->
+    <article class="proj">
+      <div class="tab-row" style="margin-left:0">
+        <span class="ptab on-dark" style="background:var(--ca-ink)">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2c1 5 4 8 9 9-5 1-8 4-9 9-1-5-4-8-9-9 5-1 8-4 9-9Z"/></svg>Chapter 01
+        </span>
+      </div>
+      <div class="proj-panel on-dark" style="background:var(--ca-ink)">
+        <div class="proj-left">
+          <span class="pdate"><i style="background:var(--ca-pink-soft)"></i>Sept 2024 – Aug 2026 · Bangalore</span>
+          <h3>Fractal Analytics</h3>
+          <p class="prole">Data Scientist</p>
+          <p class="pdesc">Two years building agentic AI, RAG and vision-language systems for Carrier, BHP and Molina Healthcare, and for Fractal's own products, Cogentiq and Flyfish. I led the BHP project and mentored an intern along the way.</p>
+          <a class="plink" href="#clients">See the client work <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
+          <div class="ptags">
+            <span class="ptag" style="background:#fff">Bedrock</span><span class="ptag" style="background:#fff">LangGraph</span><span class="ptag" style="background:#fff">RAG</span><span class="ptag" style="background:#fff">🤖 Agents</span>
+          </div>
+        </div>
+        <div class="proj-art">
+          <span class="t1"></span><span class="t2"></span>
+          <div class="frame">
+            <svg viewBox="0 0 200 150" aria-hidden="true">
+              <rect width="200" height="150" fill="#fbf7ee"/>
+              <g class="march" stroke="#191510" stroke-width="1.5" fill="none" stroke-dasharray="4 3"><path d="M100 66 42 34M100 66l58-32M100 66l-58 46M100 66l58 46"/></g>
+              <rect class="pulse" x="74" y="52" width="52" height="28" fill="#ffd748" stroke="#191510" stroke-width="1.8"/>
+              <text x="100" y="70" font-family="monospace" font-size="10" fill="#191510" text-anchor="middle">LLM</text>
+              <g class="nodes" stroke="#191510" stroke-width="1.6">
+                <circle cx="42" cy="34" r="13" fill="#f2569e"/><circle cx="158" cy="34" r="13" fill="#8ab8ff"/>
+                <circle cx="42" cy="112" r="13" fill="#a3e8c8"/><circle cx="158" cy="112" r="13" fill="#c2a0ff"/>
+              </g>
+              <g font-family="monospace" font-size="8" fill="#191510" text-anchor="middle">
+                <text x="42" y="37">RAG</text><text x="158" y="37">API</text><text x="42" y="115">SQL</text><text x="158" y="115">VLM</text>
+              </g>
+              <use href="#blossom" x="90" y="98" width="20" height="20" style="--p:#ffc7db"/>
+              <text x="100" y="142" font-family="monospace" font-size="9" fill="#191510" text-anchor="middle">multi-agent → production</text>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <!-- 02 · C-DOT -->
+    <article class="proj">
+      <div class="tab-row" style="margin-left:min(calc(16% - 40px),calc(100% - 320px))">
+        <span class="ptab mid" style="background:var(--ca-mint)">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2c1 5 4 8 9 9-5 1-8 4-9 9-1-5-4-8-9-9 5-1 8-4 9-9Z"/></svg>Chapter 02
+        </span>
+      </div>
+      <div class="proj-panel" style="background:var(--ca-mint)">
+        <div class="proj-left">
+          <span class="pdate"><i style="background:var(--ca-ink)"></i>Jan – June 2024 · New Delhi</span>
+          <h3>C-DOT</h3>
+          <p class="prole">Data Science Intern · Centre for Development of Telematics</p>
+          <p class="pdesc">Two R&amp;D projects at the Government of India's telecom research centre: a biometric face recognition system using deep learning and image super-resolution, and a Power BI dashboard for disaster management that brings in crisis data from social media.</p>
+          <div class="ptags">
+            <span class="ptag on-dark" style="background:var(--ca-ink)">Deep Learning</span><span class="ptag on-dark" style="background:var(--ca-ink)">Super-res</span><span class="ptag on-dark" style="background:var(--ca-ink)">Power BI</span><span class="ptag on-dark" style="background:var(--ca-ink)">🛰 Gov tech</span>
+          </div>
+        </div>
+        <div class="proj-art">
+          <span class="t1"></span><span class="t2"></span>
+          <div class="frame">
+            <svg viewBox="0 0 200 150" aria-hidden="true">
+              <rect width="200" height="150" fill="#fbf7ee"/>
+              <g fill="none" stroke="#191510" stroke-width="2.4" stroke-linecap="round"><path d="M62 30V20h12M138 30V20h-12M62 106v10h12M138 106v10h-12"/></g>
+              <ellipse cx="100" cy="68" rx="26" ry="32" fill="#ffc7db" stroke="#191510" stroke-width="1.8"/>
+              <circle cx="91" cy="62" r="3" fill="#191510"/><circle cx="109" cy="62" r="3" fill="#191510"/>
+              <path d="M90 80q10 8 20 0" fill="none" stroke="#191510" stroke-width="2" stroke-linecap="round"/>
+              <rect class="scan" x="66" y="66" width="68" height="3" fill="#2ea86a" opacity=".8"/>
+              <g fill="#2ea86a"><circle cx="78" cy="50" r="2"/><circle cx="122" cy="50" r="2"/><circle cx="100" cy="92" r="2"/><circle cx="80" cy="84" r="2"/><circle cx="120" cy="84" r="2"/></g>
+              <rect x="150" y="40" width="34" height="56" fill="#93e2f2" stroke="#191510" stroke-width="1.4"/>
+              <g class="bars" fill="#ffd748" stroke="#191510" stroke-width="1"><rect x="155" y="74" width="6" height="16"/><rect x="164" y="64" width="6" height="26"/><rect x="173" y="56" width="6" height="34"/></g>
+              <use href="#daisy" x="16" y="96" width="24" height="24" style="--p:#fff;--c:#ffd748"/>
+              <text x="100" y="140" font-family="monospace" font-size="9" fill="#191510" text-anchor="middle">face recognition ✓</text>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <!-- 03 · KG4ASTRA -->
+    <article class="proj">
+      <div class="tab-row" style="margin-left:min(calc(32% - 40px),calc(100% - 320px))">
+        <span class="ptab mid" style="background:var(--ca-purple)">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2c1 5 4 8 9 9-5 1-8 4-9 9-1-5-4-8-9-9 5-1 8-4 9-9Z"/></svg>Chapter 03
+        </span>
+      </div>
+      <div class="proj-panel" style="background:var(--ca-purple)">
+        <div class="proj-left">
+          <span class="pdate"><i style="background:var(--ca-ink)"></i>June – Dec 2023 · Remote</span>
+          <h3>KG4ASTRA</h3>
+          <p class="prole">Data Engineering Researcher · Extension Programme</p>
+          <p class="pdesc">Mapped Indian missile systems into a knowledge graph with Neo4j and Protégé, then worked with domain experts and helped develop a custom NLP model that segments them along the same hierarchy.</p>
+          <div class="ptags">
+            <span class="ptag" style="background:#fff">Neo4j</span><span class="ptag" style="background:#fff">Protégé</span><span class="ptag" style="background:#fff">NLP</span><span class="ptag" style="background:#fff">🕸 Knowledge graphs</span>
+          </div>
+        </div>
+        <div class="proj-art">
+          <span class="t1"></span><span class="t2"></span>
+          <div class="frame">
+            <svg viewBox="0 0 200 150" aria-hidden="true">
+              <rect width="200" height="150" fill="#fbf7ee"/>
+              <g class="march" stroke="#191510" stroke-width="1.6" fill="none" stroke-dasharray="5 3"><path d="M100 30 56 70M100 30l44 40M56 70 32 108M56 70l22 38M144 70l-22 38M144 70l24 38"/></g>
+              <g class="nodes" stroke="#191510" stroke-width="1.6">
+                <circle cx="100" cy="30" r="12" fill="#c2a0ff"/>
+                <circle cx="56" cy="70" r="10" fill="#93e2f2"/><circle cx="144" cy="70" r="10" fill="#93e2f2"/>
+                <circle cx="32" cy="108" r="8" fill="#ffd748"/><circle cx="78" cy="108" r="8" fill="#a3e8c8"/>
+                <circle cx="122" cy="108" r="8" fill="#ffd748"/><circle cx="168" cy="108" r="8" fill="#a3e8c8"/>
+              </g>
+              <use href="#blossom" x="90" y="20" width="20" height="20" style="--p:#ffc7db"/>
+              <text x="100" y="140" font-family="monospace" font-size="9" fill="#191510" text-anchor="middle">ontology → hierarchy graph</text>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- ═════════ CLIENT WORK ═════════ -->
+<section class="ca-grid" id="clients" style="padding:clamp(28px,3.6vw,52px) 0">
+  <div class="wide">
+    <div style="text-align:center">
+      <p class="ca-hand lbl-hand rv pop">at fractal, I've built for</p>
+      <div class="rv" style="margin-top:14px">
+        <span class="ca-display" style="font-size:clamp(34px,5.4vw,66px);display:inline-block" data-split>CLIENT WORK</span>
+      </div>
+    </div>
+
+    <div class="sticky-grid">
+      <article class="sticky rv drop" style="--rot:-2deg;background:var(--ca-yellow-soft)">
+        <span class="t1"></span><span class="t2"></span>
+        <span class="ctag">Agentic AI · AWS</span>
+        <h4>TariffIQ: tariff classification</h4>
+        <p>Built an agentic AI system on AWS (Bedrock, Lambda, RDS) that automates HS-code classification through the USITC API. Benchmarked Claude, Nova Pro and Cohere on a client-validated golden dataset. The output maps regulatory change to P&amp;L and margin exposure.</p>
+        <div class="who"><span class="ini" style="background:var(--ca-cyan)">CA</span><div><b>Carrier</b><span>Assessment &amp; pilot phases</span></div></div>
+      </article>
+
+      <article class="sticky rv drop" style="--rot:2deg;background:var(--ca-mint)">
+        <span class="t1"></span><span class="t2"></span>
+        <span class="ctag">Vision-language models</span>
+        <h4>Receipt-to-SAP automation</h4>
+        <p>Developed a vision-language pipeline that turns multi-line PDF receipts into SAP-ready data with Nova, Claude and Mistral. Built under the AWS RAPID program with prompt engineering, RAG and embedding retrieval, and PII-compliant throughout.</p>
+        <div class="who"><span class="ini" style="background:var(--ca-yellow)">CA</span><div><b>Carrier</b><span>Distributor order processing</span></div></div>
+      </article>
+
+      <article class="sticky rv drop" style="--rot:-1deg;background:var(--ca-cyan)">
+        <span class="t1"></span><span class="t2"></span>
+        <span class="ctag">Product · RAG</span>
+        <h4>RAG for e-commerce agents</h4>
+        <p>Implemented RAG pipelines in production, joining ChromaDB with Elasticsearch so Flyfish's e-commerce agents answer in context. Also tuned the bot architecture, LLM parameters and SQL layer, with Python ETL and Power Automate behind it.</p>
+        <div class="who"><span class="ini" style="background:var(--ca-pink-soft)">FF</span><div><b>Flyfish AI</b><span>Fractal product</span></div></div>
+      </article>
+
+      <article class="sticky rv drop" style="--rot:2deg;background:var(--ca-pink-soft)">
+        <span class="t1"></span><span class="t2"></span>
+        <span class="ctag">Product · orchestration</span>
+        <h4>Multi-agent workflows</h4>
+        <p>Improved task routing and reasoning with multi-agent workflows in LangGraph and CrewAI, plus LLMs with custom prompts for structured claim validation and API-driven automation.</p>
+        <div class="who"><span class="ini" style="background:var(--ca-mint)">CQ</span><div><b>Cogentiq AI</b><span>Fractal product</span></div></div>
+      </article>
+
+      <article class="sticky rv drop" style="--rot:-2deg;background:var(--ca-purple)">
+        <span class="t1"></span><span class="t2"></span>
+        <span class="ctag">LLM agents · backend</span>
+        <h4>LLM-agent prototype</h4>
+        <p>Built and deployed the backend for a full-stack LLM-agent prototype. Cut latency on internal code, tested and debugged the data workflows, and mentored an intern along the way.</p>
+        <div class="who"><span class="ini" style="background:var(--ca-yellow)">MH</span><div><b>Molina Healthcare</b><span>Agentic AI / LLM agents</span></div></div>
+      </article>
+
+      <article class="sticky rv drop" style="--rot:1deg;background:var(--ca-yellow)">
+        <span class="t1"></span><span class="t2"></span>
+        <span class="ctag">Behavioural data science</span>
+        <h4>GenAI for workplace safety</h4>
+        <p>Led a generative AI project aimed at reducing workplace fatalities, working with neuroscience experts to find the cognitive and behavioural factors behind safety incidents.</p>
+        <div class="who"><span class="ini" style="background:var(--ca-cyan)">BH</span><div><b>BHP Australia</b><span>Analytics × behavioural modelling × GenAI</span></div></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ═════════ WORKED WITH ═════════ -->
+<section class="ca-grid" style="padding:clamp(24px,3vw,44px) 0">
+  <div class="wide">
+    <p class="ca-hand lbl-hand rv pop" style="text-align:center">worked with &amp; published by</p>
+    <div class="tape-grid">
+      <div class="tape-cell rv scaleIn" style="transform:rotate(-2deg)"><span class="strip" style="background:var(--ca-pink-soft)"></span><b>Fractal Analytics</b></div>
+      <div class="tape-cell rv scaleIn" style="transform:rotate(1deg)"><span class="strip" style="background:var(--ca-yellow-soft)"></span><b>Carrier</b></div>
+      <div class="tape-cell rv scaleIn" style="transform:rotate(2deg)"><span class="strip" style="background:var(--ca-cyan)"></span><b>BHP</b></div>
+      <div class="tape-cell rv scaleIn" style="transform:rotate(-1deg)"><span class="strip" style="background:var(--ca-mint)"></span><b>Molina Healthcare</b></div>
+      <div class="tape-cell rv scaleIn" style="transform:rotate(-2deg)"><span class="strip" style="background:var(--ca-purple)"></span><b>C-DOT</b></div>
+      <div class="tape-cell rv scaleIn" style="transform:rotate(1deg)"><span class="strip" style="background:var(--ca-yellow-soft)"></span><b>Springer</b></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═════════ PROJECTS ═════════ -->
+<section class="ca-grid" id="projects" style="padding:clamp(28px,3.6vw,52px) 0">
+  <span class="deco desk turn" style="--s:76px;right:6%;top:50px" aria-hidden="true"><svg><use href="#daisy" style="--p:#fff;--c:var(--ca-orange)"/></svg></span>
+  <div class="wide">
+    <p class="ca-hand lbl-hand rv pop">things I've grown 🌱</p>
+    <div class="rv" style="margin-top:12px">
+      <span class="ca-display" style="font-size:clamp(34px,5.4vw,66px);display:inline-block" data-split>PROJECTS</span>
+    </div>
+
+    <div class="feat-grid">
+      <article class="res-card feat rv pop">
+        <span class="perch" data-bfly="#f2569e,#ffd748" style="--s:44px;--r:16deg;right:-16px;top:-26px;--d:1.2s"></span>
+        <a class="feat-shot" href="https://github.com/ojasvissar/walkthrough" target="_blank" rel="noopener" tabindex="-1"><img src="walkthrough.webp" width="1400" height="933" loading="lazy" decoding="async" alt="WalkThrough showing a small shop app as a four-storey 3D building, with one labelled room for each part of the code"></a>
+        <div class="feat-body">
+          <div class="res-row"><span class="mini" style="background:var(--ca-yellow)">Team project · 2026</span><span class="mini">Three.js</span><span class="mini">JavaScript</span><span class="mini">OpenAI API</span></div>
+          <h3>WalkThrough</h3>
+          <p>It started with a problem I had first-hand: getting lost in an unfamiliar codebase. So my friends and I built a way to walk through one. Paste a GitHub link and the code becomes a 3D building, with floors for layers and rooms for modules. Its AI assistant answers questions and cites the exact file and line.</p>
+          <a class="plink" href="https://github.com/ojasvissar/walkthrough" target="_blank" rel="noopener">See WalkThrough on GitHub <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
+        </div>
+      </article>
+
+      <article class="res-card feat rv pop">
+        <span class="perch" data-bfly="#8ab8ff,#c2a0ff" style="--s:44px;--r:16deg;right:-16px;top:-26px;--d:1.2s"></span>
+        <a class="feat-shot" href="https://github.com/ojasvissar/blast-radius" target="_blank" rel="noopener" tabindex="-1"><img src="blast-radius.webp" width="1400" height="933" loading="lazy" decoding="async" alt="The Blast Radius incident dashboard during a demo incident: four of five repositories affected and two fixes already merged"></a>
+        <div class="feat-body">
+          <div class="res-row"><span class="mini" style="background:var(--ca-mint)">Team project · 2026</span><span class="mini">TypeScript</span><span class="mini">AI agents</span><span class="mini">GitHub API</span></div>
+          <h3>Blast Radius</h3>
+          <p>When an npm package is compromised, someone has to find every repo it reached, open the fixes and chase approvals. I proposed the idea from first-hand experience, and together we built an AI agent that handles it over text. Fixes merge only after the owner approves and CI passes. I redesigned the live dashboard shown here.</p>
+          <a class="plink" href="https://github.com/ojasvissar/blast-radius" target="_blank" rel="noopener">See Blast Radius on GitHub <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
+        </div>
+      </article>
+    </div>
+
+    <p class="ca-hand lbl-hand rv pop" style="margin-top:clamp(38px,4.4vw,60px)">earlier, from my B.Tech days</p>
+    <div class="res-grid proj-grid" style="margin-top:16px">
+      <article class="res-card rv pop">
+        <div class="res-row"><span class="mini" style="background:var(--ca-cyan)">Python</span><span class="mini" style="background:var(--ca-yellow)">XGBoost</span></div>
+        <h3>Asteroid Hazard Classification</h3>
+        <p>Flagged hazardous asteroids with 99.7% precision and 89% recall on a 958K-record NASA JPL dataset. In other words: a small contribution to planetary defence. 🪐</p>
+        <a class="plink" href="https://github.com/ojasvissar/asteroid-hazard-classification" target="_blank" rel="noopener">See the repo <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
+      </article>
+
+      <article class="res-card rv pop">
+        <div class="res-row"><span class="mini" style="background:var(--ca-mint)">Python</span><span class="mini" style="background:var(--ca-blue)">Forecasting</span></div>
+        <h3>Climate Change Forecasting</h3>
+        <p>Regression on Berkeley Earth land temperatures from 1750 to 2015, projected to 2050. Since 1950, land has warmed about four times faster than over the full record. 🌍</p>
+        <a class="plink" href="https://github.com/Ojasv-Issar/Climate-Change-Forecasting" target="_blank" rel="noopener">See the repo <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
+      </article>
+
+      <article class="res-card rv pop">
+        <div class="res-row"><span class="mini" style="background:var(--ca-purple)">R</span><span class="mini" style="background:var(--ca-yellow-soft)">Statistics</span></div>
+        <h3>Post-pandemic NYC Airbnb</h3>
+        <p>What gets a listing noticed after COVID? Across 69,305 listings in all five boroughs, location, room type, minimum stay and availability tracked review counts. Price did not.</p>
+        <a class="plink" href="https://github.com/Ojasv-Issar/New-York-AIRBNB-Analysis" target="_blank" rel="noopener">See the repo <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
+      </article>
+
+      <article class="res-card rv pop">
+        <div class="res-row"><span class="mini" style="background:var(--ca-pink-soft)">Concept</span><span class="mini" style="background:var(--ca-mint)">Figma</span></div>
+        <h3>“Kitna Kharcha”: expense analytics</h3>
+        <p>A concept for an app that shows locals and newcomers what life in a big city really costs, area by area: rent, transport, groceries and leisure.</p>
+        <a class="plink" href="https://github.com/harshil2sharma/Kitna-Kharcha" target="_blank" rel="noopener">See the repo <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ═════════ RESEARCH ═════════ -->
+<section class="ca-grid" id="research" style="padding:clamp(28px,3.6vw,52px) 0">
+  <span class="deco desk" style="--s:66px;right:6%;top:60px;--r:12deg" aria-hidden="true"><svg><use href="#tulip" style="--p:var(--ca-magenta)"/></svg></span>
+  <div class="wrap">
+    <p class="ca-hand lbl-hand rv pop">also on paper</p>
+    <div class="rv" style="margin-top:12px">
+      <span class="ca-display" style="font-size:clamp(34px,5.4vw,66px);display:inline-block" data-split>RESEARCH</span>
+    </div>
+
+    <div class="res-grid" style="grid-template-columns:minmax(0,760px)">
+      <article class="res-card rv pop" style="position:relative">
+        <span class="perch" data-bfly="#8ab8ff,#93e2f2" style="--s:38px;--r:16deg;right:-14px;top:-22px;--d:1.8s"></span>
+        <div class="res-row"><span class="mini" style="background:var(--ca-blue)">Published · Springer 2026</span><span class="mini" style="background:var(--ca-mint)">Top 15% at ICICC 2026</span></div>
+        <h3>SneakerXchange: Enhancing User Experience Through HCI Principles in a Reselling Website</h3>
+        <p>We designed a sneaker resale site around core HCI principles, prototyped it in Figma, and tested it with experts and real users. Published in Springer's Lecture Notes in Networks and Systems, from the 9th International Conference on Innovative Computing &amp; Communication.</p>
+        <div class="res-links">
+          <a class="plink" href="https://link.springer.com/chapter/10.1007/978-3-032-30008-9_18" target="_blank" rel="noopener">Read the chapter <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
+          <a class="plink" href="https://github.com/harshil2sharma/SneakerXchange" target="_blank" rel="noopener">See the prototype <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
+        </div>
+      </article>
+
     </div>
   </div>
 </section>
@@ -1163,286 +1481,6 @@ footer .garden{margin-bottom:-4px}
   </div>
 </section>
 
-<!-- ═════════ EXPERIENCE ═════════ -->
-<section class="ca-grid" id="experience" style="padding-top:clamp(40px,6vw,72px);padding-bottom:clamp(56px,8vw,110px)">
-  <span class="deco desk turn" style="--s:84px;left:5%;top:60px" aria-hidden="true"><svg><use href="#blossom" style="--p:var(--ca-yellow-soft);--c:var(--ca-magenta)"/></svg></span>
-  <span class="deco desk" style="--s:62px;right:8%;top:110px;--r:20deg" aria-hidden="true"><svg><use href="#tulip" style="--p:var(--ca-orange)"/></svg></span>
-  <div class="work-hd" style="position:relative">
-    <p class="ca-hand lbl-hand rv pop">where I've worked!</p>
-    <div class="rv" style="margin-top:14px">
-      <span class="ca-display" style="font-size:clamp(38px,6.4vw,80px);display:inline-block" data-split>EXPERIENCE</span>
-    </div>
-    <div class="rv drop" style="--rot:-5deg;margin-top:28px;display:inline-block">
-      <span class="tape" style="background:var(--ca-pink-soft)">From knowledge graphs to multi-agent GenAI, one season at a time. 🌱</span>
-    </div>
-  </div>
-
-  <div class="stack">
-    <!-- 01 · Fractal -->
-    <article class="proj">
-      <div class="tab-row" style="margin-left:0">
-        <span class="ptab on-dark" style="background:var(--ca-ink)">
-          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2c1 5 4 8 9 9-5 1-8 4-9 9-1-5-4-8-9-9 5-1 8-4 9-9Z"/></svg>Chapter 01
-        </span>
-      </div>
-      <div class="proj-panel on-dark" style="background:var(--ca-ink)">
-        <div class="proj-left">
-          <span class="pdate"><i style="background:var(--ca-pink-soft)"></i>Sept 2024 – Aug 2026 · Bangalore</span>
-          <h3>Fractal Analytics</h3>
-          <p class="prole">Data Scientist</p>
-          <p class="pdesc">Agentic and generative AI for enterprise clients (Carrier, BHP and Molina Healthcare), plus two in-house products, Cogentiq and Flyfish. Multi-agent systems on AWS Bedrock, RAG pipelines, vision-language models and LLM benchmarking that make it past the demo.</p>
-          <a class="plink" href="#clients">See the client work <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
-          <div class="ptags">
-            <span class="ptag" style="background:#fff">Bedrock</span><span class="ptag" style="background:#fff">LangGraph</span><span class="ptag" style="background:#fff">RAG</span><span class="ptag" style="background:#fff">🤖 Agents</span>
-          </div>
-        </div>
-        <div class="proj-art">
-          <span class="t1"></span><span class="t2"></span>
-          <div class="frame">
-            <svg viewBox="0 0 200 150" aria-hidden="true">
-              <rect width="200" height="150" fill="#fbf7ee"/>
-              <g class="march" stroke="#191510" stroke-width="1.5" fill="none" stroke-dasharray="4 3"><path d="M100 66 42 34M100 66l58-32M100 66l-58 46M100 66l58 46"/></g>
-              <rect class="pulse" x="74" y="52" width="52" height="28" fill="#ffd748" stroke="#191510" stroke-width="1.8"/>
-              <text x="100" y="70" font-family="monospace" font-size="10" fill="#191510" text-anchor="middle">LLM</text>
-              <g class="nodes" stroke="#191510" stroke-width="1.6">
-                <circle cx="42" cy="34" r="13" fill="#f2569e"/><circle cx="158" cy="34" r="13" fill="#8ab8ff"/>
-                <circle cx="42" cy="112" r="13" fill="#a3e8c8"/><circle cx="158" cy="112" r="13" fill="#c2a0ff"/>
-              </g>
-              <g font-family="monospace" font-size="8" fill="#191510" text-anchor="middle">
-                <text x="42" y="37">RAG</text><text x="158" y="37">API</text><text x="42" y="115">SQL</text><text x="158" y="115">VLM</text>
-              </g>
-              <use href="#blossom" x="90" y="98" width="20" height="20" style="--p:#ffc7db"/>
-              <text x="100" y="142" font-family="monospace" font-size="9" fill="#191510" text-anchor="middle">multi-agent → production</text>
-            </svg>
-          </div>
-        </div>
-      </div>
-    </article>
-
-    <!-- 02 · C-DOT -->
-    <article class="proj">
-      <div class="tab-row" style="margin-left:min(calc(16% - 40px),calc(100% - 320px))">
-        <span class="ptab mid" style="background:var(--ca-mint)">
-          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2c1 5 4 8 9 9-5 1-8 4-9 9-1-5-4-8-9-9 5-1 8-4 9-9Z"/></svg>Chapter 02
-        </span>
-      </div>
-      <div class="proj-panel" style="background:var(--ca-mint)">
-        <div class="proj-left">
-          <span class="pdate"><i style="background:var(--ca-ink)"></i>Jan – June 2024 · New Delhi</span>
-          <h3>C-DOT</h3>
-          <p class="prole">Data Science Intern · Centre for Development of Telematics</p>
-          <p class="pdesc">Built a biometric face-recognition system with deep learning, careful data curation and image super-resolution. Researched meteorological departments worldwide to build a multimodal disaster-management dashboard in Power BI, fed by crisis data scraped and classified from social media.</p>
-          <div class="ptags">
-            <span class="ptag on-dark" style="background:var(--ca-ink)">Deep Learning</span><span class="ptag on-dark" style="background:var(--ca-ink)">Super-res</span><span class="ptag on-dark" style="background:var(--ca-ink)">Power BI</span><span class="ptag on-dark" style="background:var(--ca-ink)">🛰 Gov tech</span>
-          </div>
-        </div>
-        <div class="proj-art">
-          <span class="t1"></span><span class="t2"></span>
-          <div class="frame">
-            <svg viewBox="0 0 200 150" aria-hidden="true">
-              <rect width="200" height="150" fill="#fbf7ee"/>
-              <g fill="none" stroke="#191510" stroke-width="2.4" stroke-linecap="round"><path d="M62 30V20h12M138 30V20h-12M62 106v10h12M138 106v10h-12"/></g>
-              <ellipse cx="100" cy="68" rx="26" ry="32" fill="#ffc7db" stroke="#191510" stroke-width="1.8"/>
-              <circle cx="91" cy="62" r="3" fill="#191510"/><circle cx="109" cy="62" r="3" fill="#191510"/>
-              <path d="M90 80q10 8 20 0" fill="none" stroke="#191510" stroke-width="2" stroke-linecap="round"/>
-              <rect class="scan" x="66" y="66" width="68" height="3" fill="#2ea86a" opacity=".8"/>
-              <g fill="#2ea86a"><circle cx="78" cy="50" r="2"/><circle cx="122" cy="50" r="2"/><circle cx="100" cy="92" r="2"/><circle cx="80" cy="84" r="2"/><circle cx="120" cy="84" r="2"/></g>
-              <rect x="150" y="40" width="34" height="56" fill="#93e2f2" stroke="#191510" stroke-width="1.4"/>
-              <g class="bars" fill="#ffd748" stroke="#191510" stroke-width="1"><rect x="155" y="74" width="6" height="16"/><rect x="164" y="64" width="6" height="26"/><rect x="173" y="56" width="6" height="34"/></g>
-              <use href="#daisy" x="16" y="96" width="24" height="24" style="--p:#fff;--c:#ffd748"/>
-              <text x="100" y="140" font-family="monospace" font-size="9" fill="#191510" text-anchor="middle">face recognition ✓</text>
-            </svg>
-          </div>
-        </div>
-      </div>
-    </article>
-
-    <!-- 03 · KG4ASTRA -->
-    <article class="proj">
-      <div class="tab-row" style="margin-left:min(calc(32% - 40px),calc(100% - 320px))">
-        <span class="ptab mid" style="background:var(--ca-purple)">
-          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2c1 5 4 8 9 9-5 1-8 4-9 9-1-5-4-8-9-9 5-1 8-4 9-9Z"/></svg>Chapter 03
-        </span>
-      </div>
-      <div class="proj-panel" style="background:var(--ca-purple)">
-        <div class="proj-left">
-          <span class="pdate"><i style="background:var(--ca-ink)"></i>June – Dec 2023 · Remote</span>
-          <h3>KG4ASTRA</h3>
-          <p class="prole">Data Engineering Researcher · Extension Programme</p>
-          <p class="pdesc">Built ontology and hierarchy graphs in Neo4j and Protégé 5.5 to classify Indian missile systems by their relationships and attributes, then worked with domain experts on a custom NLP model that segments them along that hierarchy.</p>
-          <div class="ptags">
-            <span class="ptag" style="background:#fff">Neo4j</span><span class="ptag" style="background:#fff">Protégé</span><span class="ptag" style="background:#fff">NLP</span><span class="ptag" style="background:#fff">🕸 Knowledge graphs</span>
-          </div>
-        </div>
-        <div class="proj-art">
-          <span class="t1"></span><span class="t2"></span>
-          <div class="frame">
-            <svg viewBox="0 0 200 150" aria-hidden="true">
-              <rect width="200" height="150" fill="#fbf7ee"/>
-              <g class="march" stroke="#191510" stroke-width="1.6" fill="none" stroke-dasharray="5 3"><path d="M100 30 56 70M100 30l44 40M56 70 32 108M56 70l22 38M144 70l-22 38M144 70l24 38"/></g>
-              <g class="nodes" stroke="#191510" stroke-width="1.6">
-                <circle cx="100" cy="30" r="12" fill="#c2a0ff"/>
-                <circle cx="56" cy="70" r="10" fill="#93e2f2"/><circle cx="144" cy="70" r="10" fill="#93e2f2"/>
-                <circle cx="32" cy="108" r="8" fill="#ffd748"/><circle cx="78" cy="108" r="8" fill="#a3e8c8"/>
-                <circle cx="122" cy="108" r="8" fill="#ffd748"/><circle cx="168" cy="108" r="8" fill="#a3e8c8"/>
-              </g>
-              <use href="#blossom" x="90" y="20" width="20" height="20" style="--p:#ffc7db"/>
-              <text x="100" y="140" font-family="monospace" font-size="9" fill="#191510" text-anchor="middle">ontology → hierarchy graph</text>
-            </svg>
-          </div>
-        </div>
-      </div>
-    </article>
-  </div>
-</section>
-
-<!-- ═════════ CLIENT WORK ═════════ -->
-<section class="ca-grid" id="clients" style="padding:clamp(28px,3.6vw,52px) 0">
-  <div class="wide">
-    <div style="text-align:center">
-      <p class="ca-hand lbl-hand rv pop">at fractal, I've built for</p>
-      <div class="rv" style="margin-top:14px">
-        <span class="ca-display" style="font-size:clamp(34px,5.4vw,66px);display:inline-block" data-split>CLIENT WORK</span>
-      </div>
-    </div>
-
-    <div class="sticky-grid">
-      <article class="sticky rv drop" style="--rot:-2deg;background:var(--ca-yellow-soft)">
-        <span class="t1"></span><span class="t2"></span>
-        <span class="ctag">AWS multi-agent</span>
-        <h4>TariffIQ: tariff regulation &amp; exposure</h4>
-        <p>Built the Trade Regulation Interpretation Agent on Bedrock, Lambda and RDS. It automates HS-code classification through the USITC API and benchmarks Claude, Nova Pro and Cohere against a client-validated golden dataset. The output maps regulatory change to P&amp;L and margin exposure.</p>
-        <div class="who"><span class="ini" style="background:var(--ca-cyan)">CA</span><div><b>Carrier</b><span>Assessment &amp; pilot phases</span></div></div>
-      </article>
-
-      <article class="sticky rv drop" style="--rot:2deg;background:var(--ca-mint)">
-        <span class="t1"></span><span class="t2"></span>
-        <span class="ctag">Behavioural data science</span>
-        <h4>GenAI for workplace safety</h4>
-        <p>Led a GenAI-driven behavioural data science initiative to reduce workplace fatalities, working with neuroscience experts to find the cognitive and behavioural factors behind safety incidents.</p>
-        <div class="who"><span class="ini" style="background:var(--ca-yellow)">BH</span><div><b>BHP Australia</b><span>Analytics × behavioural modelling × GenAI</span></div></div>
-      </article>
-
-      <article class="sticky rv drop" style="--rot:-1deg;background:var(--ca-cyan)">
-        <span class="t1"></span><span class="t2"></span>
-        <span class="ctag">Vision-language models</span>
-        <h4>Receipt-to-SAP automation</h4>
-        <p>A GenAI pipeline that reads multi-line PDF receipts with Nova, Claude and Mistral, extracts structured data and exports CSVs straight to SAP. Built under the AWS RAPID program with prompt engineering, RAG and embedding retrieval, and kept PII-compliant throughout.</p>
-        <div class="who"><span class="ini" style="background:var(--ca-pink-soft)">CA</span><div><b>Carrier</b><span>Distributor order processing</span></div></div>
-      </article>
-
-      <article class="sticky rv drop" style="--rot:2deg;background:var(--ca-pink-soft)">
-        <span class="t1"></span><span class="t2"></span>
-        <span class="ctag">Agentic AI · full-stack</span>
-        <h4>LLM-agent proof of concept</h4>
-        <p>Built and deployed the backend for a full-stack agentic-AI POC. Cut latency on internal code, tested and debugged the data workflows, and mentored an intern along the way.</p>
-        <div class="who"><span class="ini" style="background:var(--ca-mint)">MH</span><div><b>Molina Healthcare</b><span>Agentic AI / LLM agents</span></div></div>
-      </article>
-
-      <article class="sticky rv drop" style="--rot:-2deg;background:var(--ca-purple)">
-        <span class="t1"></span><span class="t2"></span>
-        <span class="ctag">Product · orchestration</span>
-        <h4>Multi-agent claim validation</h4>
-        <p>Multi-agent orchestration in Python with LangGraph and CrewAI for better task routing and reasoning, plus LLMs with custom prompts for structured claim validation and API-driven automation.</p>
-        <div class="who"><span class="ini" style="background:var(--ca-yellow)">CQ</span><div><b>Cogentiq AI</b><span>Fractal product</span></div></div>
-      </article>
-
-      <article class="sticky rv drop" style="--rot:1deg;background:var(--ca-yellow)">
-        <span class="t1"></span><span class="t2"></span>
-        <span class="ctag">Product · RAG</span>
-        <h4>Customer-service agents</h4>
-        <p>Agentic customer service with LangChain. RAG pipelines join ChromaDB with Elasticsearch/Lucene for context-aware answers. Also tuned the bot architecture, LLM parameters and SQL layer, and used Python ETL and Power Automate to keep the pipelines reliable.</p>
-        <div class="who"><span class="ini" style="background:var(--ca-cyan)">FF</span><div><b>Flyfish AI</b><span>Fractal product</span></div></div>
-      </article>
-    </div>
-  </div>
-</section>
-
-<!-- ═════════ WORKED WITH ═════════ -->
-<section class="ca-grid" style="padding:clamp(24px,3vw,44px) 0">
-  <div class="wide">
-    <p class="ca-hand lbl-hand rv pop" style="text-align:center">worked with</p>
-    <div class="tape-grid">
-      <div class="tape-cell rv scaleIn" style="transform:rotate(-2deg)"><span class="strip" style="background:var(--ca-pink-soft)"></span><b>Springer</b></div>
-      <div class="tape-cell rv scaleIn" style="transform:rotate(1deg)"><span class="strip" style="background:var(--ca-yellow-soft)"></span><b>Fractal Analytics</b></div>
-      <div class="tape-cell rv scaleIn" style="transform:rotate(2deg)"><span class="strip" style="background:var(--ca-cyan)"></span><b>Carrier</b></div>
-      <div class="tape-cell rv scaleIn" style="transform:rotate(-1deg)"><span class="strip" style="background:var(--ca-mint)"></span><b>BHP</b></div>
-      <div class="tape-cell rv scaleIn" style="transform:rotate(-2deg)"><span class="strip" style="background:var(--ca-purple)"></span><b>Molina Healthcare</b></div>
-      <div class="tape-cell rv scaleIn" style="transform:rotate(1deg)"><span class="strip" style="background:var(--ca-yellow-soft)"></span><b>C-DOT</b></div>
-    </div>
-  </div>
-</section>
-
-<!-- ═════════ PROJECTS ═════════ -->
-<section class="ca-grid" id="projects" style="padding:clamp(28px,3.6vw,52px) 0">
-  <span class="deco desk turn" style="--s:76px;left:4%;top:50px" aria-hidden="true"><svg><use href="#daisy" style="--p:#fff;--c:var(--ca-orange)"/></svg></span>
-  <div class="wide">
-    <p class="ca-hand lbl-hand rv pop">things I've grown 🌱</p>
-    <div class="rv" style="margin-top:12px">
-      <span class="ca-display" style="font-size:clamp(34px,5.4vw,66px);display:inline-block" data-split>PROJECTS</span>
-    </div>
-
-    <div class="res-grid proj-grid">
-      <article class="res-card rv pop">
-        <div class="res-row"><span class="mini" style="background:var(--ca-cyan)">Nov 2023</span><span class="mini" style="background:var(--ca-yellow)">Classification</span></div>
-        <h3>Asteroid Hazard Classification</h3>
-        <p>Used a curated NASA JPL-Caltech dataset to separate hazardous from non-hazardous asteroids by their astronomical properties. In other words: a small contribution to planetary defence. 🪐</p>
-        <a class="plink" href="https://github.com/harshil2sharma/Applying-Machine-Learning-Principles-to-Categorize-Asteroids-as-Hazardous-or-Non-Hazardous" target="_blank" rel="noopener">See the repo <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
-      </article>
-
-      <article class="res-card rv pop">
-        <div class="res-row"><span class="mini" style="background:var(--ca-pink-soft)">Nov 2023</span><span class="mini" style="background:var(--ca-mint)">Predictive model</span></div>
-        <h3>“Kitna Kharcha”: expense analytics</h3>
-        <p>A predictive urban-finance model that estimates location-specific costs for housing, transport, groceries and leisure, so planning a life in a big city starts with real numbers.</p>
-        <a class="plink" href="https://github.com/harshil2sharma/Kitna-Kharcha" target="_blank" rel="noopener">See the repo <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
-      </article>
-
-      <article class="res-card rv pop">
-        <div class="res-row"><span class="mini" style="background:var(--ca-purple)">Nov 2022</span><span class="mini" style="background:var(--ca-yellow-soft)">R · Geospatial</span></div>
-        <h3>Post-pandemic NYC Airbnb</h3>
-        <p>100K+ listings across all five boroughs, analysed for post-COVID pricing recovery and demand shifts. Statistical modelling and maps surfaced a 35% price rise in the outer boroughs over pre-pandemic levels.</p>
-        <a class="plink" href="https://github.com/Ojasv-Issar/New-York-AIRBNB-Analysis" target="_blank" rel="noopener">See the repo <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
-      </article>
-
-      <article class="res-card rv pop">
-        <div class="res-row"><span class="mini" style="background:var(--ca-mint)">Oct 2022</span><span class="mini" style="background:var(--ca-blue)">Python · Regression</span></div>
-        <h3>Climate Change Forecasting</h3>
-        <p>Regression-based forecasting over 250 years of Earth surface temperature data, with a predictive model for the average temperature rise by 2050. 🌍</p>
-        <a class="plink" href="https://github.com/Ojasv-Issar/Climate-Change-Forecasting" target="_blank" rel="noopener">See the repo <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
-      </article>
-
-      <article class="res-card rv pop">
-        <div class="res-row"><span class="mini" style="background:var(--ca-yellow)">Oct 2022</span><span class="mini" style="background:var(--ca-pink-soft)">HCI · Figma</span></div>
-        <h3>SneakerXchange</h3>
-        <p>A fully working reselling-site prototype in Figma, designed around core HCI principles: clear navigation, intuitive search, personalised recommendations and mobile responsiveness. It later became a published paper. ✿</p>
-        <a class="plink" href="https://github.com/harshil2sharma/SneakerXchange" target="_blank" rel="noopener">See the repo <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
-      </article>
-    </div>
-  </div>
-</section>
-
-<!-- ═════════ RESEARCH ═════════ -->
-<section class="ca-grid" id="research" style="padding:clamp(28px,3.6vw,52px) 0">
-  <span class="deco desk" style="--s:66px;right:6%;top:60px;--r:12deg" aria-hidden="true"><svg><use href="#tulip" style="--p:var(--ca-magenta)"/></svg></span>
-  <div class="wrap">
-    <p class="ca-hand lbl-hand rv pop">also on paper</p>
-    <div class="rv" style="margin-top:12px">
-      <span class="ca-display" style="font-size:clamp(34px,5.4vw,66px);display:inline-block" data-split>RESEARCH</span>
-    </div>
-
-    <div class="res-grid" style="grid-template-columns:minmax(0,760px)">
-      <article class="res-card rv pop" style="position:relative">
-        <span class="perch" data-bfly="#8ab8ff,#93e2f2" style="--s:38px;--r:16deg;right:-14px;top:-22px;--d:1.8s"></span>
-        <div class="res-row"><span class="mini" style="background:var(--ca-blue)">ICICC 2026</span><span class="mini" style="background:var(--ca-mint)">Accepted · top 15%</span></div>
-        <h3>SneakerXchange: Enhancing User Experience through HCI Principles in a Reselling Website</h3>
-        <p>9th International Conference on Innovative Computing &amp; Communication · Springer Lecture Notes in Networks and Systems.</p>
-        <div class="res-row"><span class="mini">HCI</span><span class="mini">UX Research</span><span class="mini">Springer LNNS</span></div>
-      </article>
-
-    </div>
-  </div>
-</section>
-
 <!-- ═════════ BLOG ═════════ -->
 <section class="ca-grid" id="blog" style="padding:clamp(28px,3.6vw,52px) 0">
   <span class="deco desk turn" style="--s:70px;left:5%;top:40px" aria-hidden="true"><svg><use href="#blossom" style="--p:var(--ca-yellow-soft);--c:var(--ca-magenta)"/></svg></span>
@@ -1506,11 +1544,11 @@ footer .garden{margin-bottom:-4px}
     <div class="tool-grid">
       <article class="tool rv pop">
         <h3><svg viewBox="-24 -24 48 48" aria-hidden="true"><use href="#daisy" x="-24" y="-24" width="48" height="48" style="--p:var(--ca-yellow-soft);--c:var(--ca-magenta)"/></svg>Generative &amp; agentic AI</h3>
-        <div class="res-row"><span class="mini">LLMs</span><span class="mini">VLMs</span><span class="mini">RAG</span><span class="mini">Multi-agent</span><span class="mini">LangGraph</span><span class="mini">LangChain</span><span class="mini">CrewAI</span><span class="mini">Prompt eng.</span><span class="mini">Guardrails</span></div>
+        <div class="res-row"><span class="mini">Claude</span><span class="mini">GPT</span><span class="mini">Gemini</span><span class="mini">Mistral</span><span class="mini">VLMs</span><span class="mini">RAG</span><span class="mini">LangGraph</span><span class="mini">LangChain</span><span class="mini">CrewAI</span><span class="mini">Evaluation</span><span class="mini">Guardrails</span></div>
       </article>
       <article class="tool rv pop">
         <h3><svg viewBox="-24 -24 48 48" aria-hidden="true"><use href="#blossom" x="-24" y="-24" width="48" height="48" style="--p:var(--ca-pink-soft)"/></svg>ML &amp; deep learning</h3>
-        <div class="res-row"><span class="mini">PyTorch</span><span class="mini">TensorFlow</span><span class="mini">Keras</span><span class="mini">scikit-learn</span><span class="mini">OpenCV</span><span class="mini">CNN</span><span class="mini">YOLO</span><span class="mini">GANs</span><span class="mini">NLP</span><span class="mini">Time series</span></div>
+        <div class="res-row"><span class="mini">PyTorch</span><span class="mini">TensorFlow</span><span class="mini">Keras</span><span class="mini">scikit-learn</span><span class="mini">XGBoost</span><span class="mini">OpenCV</span><span class="mini">CNN</span><span class="mini">YOLO</span><span class="mini">GANs</span><span class="mini">NLP</span><span class="mini">Time series</span></div>
       </article>
       <article class="tool rv pop">
         <h3><svg viewBox="0 0 40 44" aria-hidden="true"><use href="#tulip" width="40" height="44" style="--p:var(--ca-purple)"/></svg>Languages &amp; data</h3>
@@ -1518,7 +1556,7 @@ footer .garden{margin-bottom:-4px}
       </article>
       <article class="tool rv pop">
         <h3><svg viewBox="0 0 40 40" aria-hidden="true"><use href="#leaf" width="40" height="40"/></svg>Cloud, data stores &amp; tools</h3>
-        <div class="res-row"><span class="mini">AWS</span><span class="mini">Docker</span><span class="mini">CI/CD</span><span class="mini">FAISS</span><span class="mini">ChromaDB</span><span class="mini">Elasticsearch</span><span class="mini">MongoDB</span><span class="mini">Power BI</span><span class="mini">Tableau</span><span class="mini">Figma</span></div>
+        <div class="res-row"><span class="mini">AWS Bedrock</span><span class="mini">Lambda</span><span class="mini">RDS</span><span class="mini">Docker</span><span class="mini">Git</span><span class="mini">CI/CD</span><span class="mini">FAISS</span><span class="mini">ChromaDB</span><span class="mini">Elasticsearch</span><span class="mini">MongoDB</span><span class="mini">Neo4j</span><span class="mini">Power BI</span><span class="mini">Tableau</span><span class="mini">Figma</span></div>
       </article>
     </div>
   </div>
@@ -1597,7 +1635,7 @@ footer .garden{margin-bottom:-4px}
         <span class="av" style="background:var(--ca-yellow)">HS</span>
         <div>
           <b>Harshil Sharma</b>
-          <p>Open to Data Science, GenAI and ML engineering roles, research collaborations, and swapping baking recipes. 🧁</p>
+          <p>Open to AI engineering, data science and ML roles, research collaborations, and swapping baking recipes. 🧁</p>
           <span class="react"><svg viewBox="-24 -24 48 48" aria-hidden="true"><use href="#daisy" x="-24" y="-24" width="48" height="48" style="--p:#fff;--c:var(--ca-yellow)"/></svg>1</span>
         </div>
       </div>
@@ -1625,11 +1663,11 @@ footer .garden{margin-bottom:-4px}
     <div class="f-top">
       <div>
         <p class="f-name">Harshil Sharma</p>
-        <p class="f-role"><i style="background:var(--ca-magenta)"></i>Data Scientist · MDS @ UBC</p>
+        <p class="f-role"><i style="background:var(--ca-magenta)"></i>AI Engineer &amp; Data Scientist · MDS @ UBC</p>
       </div>
       <div class="f-r">
         <nav class="f-nav">
-          <a href="#about">About</a><a href="#education">Education</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#research">Research</a><a href="#blog">Blog</a>
+          <a href="#about">About</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#research">Research</a><a href="#education">Education</a><a href="#blog">Blog</a>
           <a href="resume.html">Résumé</a>
         </nav>
         <div style="display:flex;gap:11px">
